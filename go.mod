@@ -1,4 +1,4 @@
-module gitlab.ikbvip.com/iec/mtm/backend/iec-mtm-common
+module github.com/804690954/go-base-common
 
 go 1.18
 

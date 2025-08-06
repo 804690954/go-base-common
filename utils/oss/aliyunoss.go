@@ -11,8 +11,8 @@ import (
 	"bytes"
 	"errors"
 	"fmt"
-	"github.com/aliyun/aliyun-oss-go-sdk/oss"
-	"gitlab.ikbvip.com/iec/mtm/backend/iec-mtm-common/utils/md5"
+	"github.com/804690954/go-base-common/utils/md5"
+	"github.com/aliy
 	"mime/multipart"
 	"path"
 	"strconv"

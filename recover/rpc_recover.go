@@ -2,7 +2,7 @@ package recover
 
 import (
 	"context"
-	mylog "gitlab.ikbvip.com/iec/mtm/backend/iec-mtm-common/log"
+	mylog "github.com/804690954/go-base-common/log"
 	"google.golang.org/grpc"
 )
 

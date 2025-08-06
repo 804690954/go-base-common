@@ -1,9 +1,9 @@
 package rocketmq
 
 import (
+	mylog "github.com/804690954/go-base-comm
 	sdk "github.com/aliyunmq/mq-http-go-sdk"
 	"github.com/gogap/errors"
-	mylog "gitlab.ikbvip.com/iec/mtm/backend/iec-mtm-common/log"
 	"strings"
 	"time"
 )

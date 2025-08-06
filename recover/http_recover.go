@@ -1,7 +1,7 @@
 package recover
 
 import (
-	mylog "gitlab.ikbvip.com/iec/mtm/backend/iec-mtm-common/log"
+	mylog "github.com/804690954/go-base-common/log"
 	"net/http"
 )
 
