@@ -1,4 +1,4 @@
-module github.com/804690954/go-base-common
+module github.com/Nova-Excess-Energy/go-base-common
 
 go 1.18
 
