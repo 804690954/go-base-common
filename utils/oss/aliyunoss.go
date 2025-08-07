@@ -12,7 +12,7 @@ import (
 	"errors"
 	"fmt"
 	"github.com/804690954/go-base-common/utils/md5"
-	"github.com/aliy
+	"github.com/aliyun/aliyun-oss-go-sdk/oss"
 	"mime/multipart"
 	"path"
 	"strconv"

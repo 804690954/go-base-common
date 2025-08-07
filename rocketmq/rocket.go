@@ -1,7 +1,7 @@
 package rocketmq
 
 import (
-	mylog "github.com/804690954/go-base-comm
+	mylog "github.com/804690954/go-base-common/log"
 	sdk "github.com/aliyunmq/mq-http-go-sdk"
 	"github.com/gogap/errors"
 	"strings"
