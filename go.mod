@@ -31,6 +31,7 @@ require (
 	gorm.io/gorm v1.24.0
 )
 
+
 require (
 	github.com/ClickHouse/ch-go v0.53.0 // indirect; indirec
 	github.com/ClickHouse/clickhouse-go/v2 v2.8.3 // indirect
