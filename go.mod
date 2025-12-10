@@ -18,7 +18,6 @@ require (
 	github.com/natefinch/lumberjack v2.0.0+incompatible
 	github.com/nicksnyder/go-i18n/v2 v2.2.0
 	github.com/pkg/errors v0.9.1
-	github.com/segmentio/kafka-go v0.4.42
 	github.com/shopspring/decimal v1.3.1
 	github.com/silenceper/wechat/v2 v2.1.2
 	github.com/xxl-job/xxl-job-executor-go v1.1.0
@@ -30,7 +29,6 @@ require (
 	gorm.io/driver/mysql v1.4.1
 	gorm.io/gorm v1.24.0
 )
-
 
 require (
 	github.com/ClickHouse/ch-go v0.53.0 // indirect; indirec

@@ -2,7 +2,7 @@ package recover
 
 import (
 	"context"
-	mylog "github.com/804690954/go-base-common/log"
+	mylog "github.com/Nova-Excess-Energy/go-base-common/log"
 	"google.golang.org/grpc"
 )
 

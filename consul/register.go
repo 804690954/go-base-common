@@ -12,7 +12,7 @@ import (
 	"github.com/zeromicro/go-zero/core/netx"
 	"github.com/zeromicro/go-zero/core/proc"
 
-	mylog "github.com/804690954/go-base-common/log"
+	mylog "github.com/Nova-Excess-Energy/go-base-common/log"
 )
 
 // RegisterService register service to consul
